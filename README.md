@@ -179,3 +179,11 @@ MIT — do anything, just keep the copyright.
 ## 📄 Credits
 - FFmpeg — the Swiss Army knife for media
 - Python — batteries included
+
+---
+
+## 👨‍💻 Authors
+
+- **Mohaned Salaheldiin** — Project creator
+- **ChatGPT (OpenAI Assistant)** — Technical guidance & scripting help
+
