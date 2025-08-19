@@ -10,29 +10,6 @@
 
 ---
 
-## 📦 Repository Structure
-```
-pptx-audio-extractor/
-├─ pptx_audio_to_mp3.py        # main script
-├─ README.md                   # this documentation
-└─ .gitignore                  # (optional) __pycache__ / OS junk
-```
-
-Suggested `.gitignore`:
-```
-# Python
-__pycache__/
-*.pyc
-# OS
-.DS_Store
-Thumbs.db
-# Outputs
-*.mp3
-list.txt
-```
-
----
-
 ## ✅ Requirements
 - **Python** 3.8+
 - **FFmpeg** in PATH  
